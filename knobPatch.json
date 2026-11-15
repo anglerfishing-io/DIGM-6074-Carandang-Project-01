@@ -1,0 +1,9 @@
+{
+    "som": "seed",
+    "components": {
+        "knobPatch1": {
+            "component": "AnalogControl",
+            "pin": 20
+        }
+    }
+}
